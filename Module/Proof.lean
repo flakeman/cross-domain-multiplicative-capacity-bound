@@ -1,0 +1,2 @@
+-- Paste the original Proof.lean or provide its Shupp document ID.
+-- The text under “Current Proof.lean” contains no theorem statement or proof.
